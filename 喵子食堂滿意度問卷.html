@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-tw">
+<head>
+	<meta charset="utf-8">
+	<title>喵子食堂滿意度問卷</title>
+	<style>
+		body{
+			background-image:url(background.jpg);
+			background-repeat:no-repeat;
+			background-position:center;
+			background-size:cover;
+		}
+	</style>
+</head>
+<body>
+
+	<header>
+		<h1>喵子食堂滿意度問卷<img src="logo.png" width="70"></h1>
+	</header>
+	
+	<main>
+		<aside>
+			<p>我們會用心地去參考每位顧客寶貴的意見</p>
+		</aside>
+		
+		<article>
+			<form action="" method="post">
+				<div>
+					<label>電話號碼:<input type="tel" name="phone" placeholder="0912345678" maxlength="10" autofocus required></label>
+				</div>
+				
+				<div>
+					<label>用餐日期:<input type="date" name="dd"></label>
+				</div>
+				
+				<fieldset>
+					<legend>餐點美味:</legend>
+					<label><input type="radio" name="taste" value="4" required>非常美味（口味極佳，完全符合我的胃口）</label><br>
+					<label><input type="radio" name="taste" value="3">味道不錯（表現穩定，算是一次滿意的用餐）</label><br>
+					<label><input type="radio" name="taste" value="2">表現普通（口味偏淡/偏鹹，沒有特別驚豔）</label><br>
+					<label><input type="radio" name="taste" value="1">不合胃口（飯菜太油、過冷或烹調需要改善）</label><br>
+				</fieldset>
+				
+				<fieldset>
+					<legend>出餐速度:</legend>
+					<label><input type="radio" name="speed" value="4" required>非常迅速（幾乎不用等，3-5 分鐘內端上桌）</label><br>
+					<label><input type="radio" name="speed" value="3">速度正常（正常等候，約 5-10 分鐘）</label><br>
+					<label><input type="radio" name="speed" value="2">稍微偏慢（等稍微久，約 10-15 分鐘）</label><br>
+					<label><input type="radio" name="speed" value="1">等候過久（超過 15 分鐘以上，需要催促）</label><br>
+				</fieldset>
+				
+				<fieldset>
+					<legend>店內用餐環境衛生:</legend>
+					<label><input type="radio" name="clean" value="4" required>非常乾淨（一塵不染）</label><br>
+					<label><input type="radio" name="clean" value="3">整潔合格（整體舒適）</label><br>
+					<label><input type="radio" name="clean" value="2">有待加強（桌面或地板不乾淨）</label><br>
+					<label><input type="radio" name="clean" value="1">難以接受（有異味或明顯髒亂）</label><br>
+				</fieldset>
+				
+				<fieldset>
+					<legend>人員服務態度:</legend>
+					<label><input type="radio" name="service" value="4" required>非常親切（熱情主動、笑容滿面，讓人感覺溫馨）</label><br>
+					<label><input type="radio" name="service" value="3">禮貌友善（態度良好，點餐與打菜效率高）</label><br>
+					<label><input type="radio" name="service" value="2">反應冷淡（表現普通，無特別互動或流於機械式）</label><br>
+					<label><input type="radio" name="service" value="1">態度不佳（語氣不耐煩、或服務時缺乏基本禮貌）</label><br>
+				</fieldset>
+				
+				<div>
+					<p>對於本店或服務人員的建議：</p>
+					<textarea name="feedback" cols="30" rows="5" placeholder="請留下您的寶貴意見..."></textarea>
+				</div>
+				
+				<div>
+					<input type="submit" value="提交">
+				</div>
+			</form>
+		</article>
+	</main>
+	
+	<footer>
+		
+	</footer>
+	
+</body>
+</html>
